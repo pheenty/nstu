@@ -1,10 +1,10 @@
 #import "/templates/default.typ": *
-#import "../../plot.typ": plot_pts
-#import "../../math_utils.typ": *
+#import "/templates/plot.typ": plot_pts
+#import "/templates/math_utils.typ": *
 #import "@preview/auto-div:0.1.0": poly-div
 
 #show: format
-#set grid(columns: (1fr, 1fr))
+#set grid(columns: (1fr,) * 2)
 
 #init[
   = Индивидуальное домашнее задание

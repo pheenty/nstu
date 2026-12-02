@@ -1,5 +1,4 @@
 #import "definitions.typ": *
-#import "../../math_utils.typ": *
 #import "/templates/default.typ": *
 
 #show: format
@@ -11,11 +10,7 @@
 
 #let thing(..which) = (
   range(5)
-    .map(_ => grid(columns: (
-        1fr,
-        1fr,
-        1fr,
-      ), stroke: 0.5pt, inset: 0.5em, ..which))
+    .map(_ => grid(columns: (1fr,) * 3, stroke: 0.5pt, inset: 0.5em, ..which))
     .join(v(1fr))
 )
 

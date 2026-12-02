@@ -120,6 +120,7 @@
   },
 ) = {
   set align(center)
+  set par(first-line-indent: 0pt)
   uni
   v(3fr)
   theme.intersperse(v(2fr)).sum()

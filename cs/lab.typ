@@ -50,7 +50,7 @@
         "#theme"
       ],
 
-      align(left + horizon, grid(columns: (1fr, 1fr), inset: 1em, stroke: gray)[
+      align(left + horizon, grid(columns: (1fr,) * 2, inset: 1em, stroke: gray)[
         Факультет: АВТФ \
         Группа: #group \
         Студент(ы): #authors.join([, ])

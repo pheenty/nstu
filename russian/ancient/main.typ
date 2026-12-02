@@ -3,7 +3,7 @@
 
 #set text(10pt)
 #align(center + horizon, table(
-  columns: (1fr, 1fr, 1fr, 1fr),
+  columns: (1fr,) * 4,
   table.header([Значение], [Древнегреческий], [Латынь], [Примеры]),
   ..yaml("data.yml")
     .map(entry => (

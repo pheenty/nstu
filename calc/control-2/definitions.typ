@@ -1,4 +1,4 @@
-#import "../../math_utils.typ": *
+#import "/templates/math_utils.typ": *
 
 #let equivalents = [
   = Эквивалентности

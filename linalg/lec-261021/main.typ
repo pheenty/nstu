@@ -1,5 +1,5 @@
 #import "/templates/default.typ": *
-#import "../../math_utils.typ": *
+#import "/templates/math_utils.typ": *
 #show: format
 
 #init[

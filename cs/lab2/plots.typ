@@ -1,4 +1,4 @@
-#import "/math/plot.typ": plot_fn
+#import "/templates/plot.typ": plot_fn
 
 #let actual = ($ 1 / sqrt(1 + x) $, x => 1 / calc.sqrt(1 + x))
 #let next_member(x, prev, n) = prev * (-x) * (2 * n - 1) / (2 * n)

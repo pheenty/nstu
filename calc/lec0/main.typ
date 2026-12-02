@@ -1,6 +1,6 @@
 #import "/templates/default.typ": *
-#import "../../plot.typ": plot_fn
-#import "../../math_utils.typ": *
+#import "/templates/plot.typ": plot_fn
+#import "/templates/math_utils.typ": *
 
 #show: format
 #init(
