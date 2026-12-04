@@ -573,3 +573,52 @@
     issue: 5 (49)
   date: 2014
   page-range: 101-105
+
+# https://cyberleninka.ru/article/n/vstrecha-v-i-ulyanova-lenina-3-aprelya-1917-g-na-finlyandskom-vokzale-v-vospominaniyah
+13-возвращение-ленина:
+  type: article
+  author: Тарасов, Константин Андреевич
+  title: Встреча В. И. Ульянова (Ленина) 3 апреля 1917 г. на Финляндском вокзале в воспоминаниях
+  parent:
+    title: Петербургский исторический журнал
+    issue: 1
+  date: 2014
+  page-range: 137-153
+
+# https://cyberleninka.ru/article/n/ob-aprelskih-tezisah-v-i-lenina
+13-апрельские-тезисы:
+  type: article
+  author: Горлов, Александр Витальевич
+  title: Об апрельских тезисах В. И. Ленина
+  parent:
+    title: Вестник экспертного совета
+    issue: 3 (38)
+  date: 2024
+  page-range: 60-67
+
+# https://cyberleninka.ru/article/n/bolsheviki-kak-partiya-grazhdanskoy-voyny-radikalnye-sotsialisty-v-propagande-ih-protivnikov-mart-aprel-1917-g
+13-партия-гражданской-войны:
+  type: article
+  author: Шумяков, Рауф Артурович
+  title: "«Большевики» как «партия гражданской войны»: радикальные социалисты в пропаганде их противников (март – апрель 1917 г.)"
+  parent:
+    title: Новейшая история России
+    volume: 15
+    issue: 1
+  date: 2025
+  page-range: 22-36
+
+# https://cyberleninka.ru/article/n/partiya-menshevikov-v-rossiyskoy-revolyutsii-1917-goda-diskussionnye-problemy
+13-меньшевики:
+  type: article
+  author: Яковлева, Светлана Ильинична
+  title: "Партия меньшевиков в Российской революции 1917 года: дискуссионные проблемы"
+  parent:
+    type: web
+    title: ХХ век и Россия
+  date: 2023
+  issue: 11
+  page-range: 59-63
+  url:
+    value: https://sbornik.libsmr.ru/content/files/catalog1/v11/sb11_06.pdf
+    date: 2026-12-04
