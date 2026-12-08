@@ -622,3 +622,60 @@
   url:
     value: https://sbornik.libsmr.ru/content/files/catalog1/v11/sb11_06.pdf
     date: 2026-12-04
+
+# https://cyberleninka.ru/article/n/vtoroy-pyatiletniy-plan-i-ego-realizatsiya-v-1933-1937-gg-mnogolikaya-sudba
+14-вторая-пятилетка-итоги:
+  type: article
+  author: Фельдман, Михаил Аркадьевич
+  title: "Второй пятилетний план и его реализация в 1933–1937 гг.: многоликая судьба"
+  parent:
+    title: Вопросы теоретической экономики
+    issue: 2
+  date: 2026
+  page-range: 194-208
+
+# https://cyberleninka.ru/article/n/vtoroy-pyatiletniy-plan-evolyutsiya-podhodov-k-realizatsii-v-period-1933-1936-gg
+14-вторая-пятилетка-эволюция:
+  type: article
+  author: Фельдман, Михаил Аркадьевич
+  title: "Второй пятилетний план: эволюция подходов к реализации в период 1933–1936 гг."
+  parent:
+    title: Вопросы теоретической экономики
+    issue: 3
+  date: 2021
+  page-range: 127-144
+
+# https://cyberleninka.ru/article/n/problema-prostranstvennogo-razmescheniya-promyshlennosti-v-gody-vtoroy-pyatiletki-sovremennye-podhody
+14-размещение-промышленности:
+  type: article
+  author: Фельдман, Михаил Аркадьевич
+  title: Проблема пространственного размещения промышленности в годы второй пятилетки (современные подходы)
+  parent:
+    title: Россия и современный мир
+    issue: 4 (113)
+  date: 2021
+  page-range: 169-183
+
+# https://cyberleninka.ru/article/n/upravlenie-gosudarstvennymi-investitsiyami-vtorogo-pyatiletnego-plana-promyshlennogo-proizvodstva
+14-инвестиции-пятилетки:
+  type: article
+  author:
+    - Тарелкин, А. А.
+    - Тюкавкин, И. Н.
+  title: Управление государственными инвестициями второго пятилетнего плана промышленного производства
+  parent:
+    title: Основы экономики, управления и права
+    issue: 4 (16)
+  date: 2014
+  page-range: 42-48
+
+# https://cyberleninka.ru/article/n/razvitie-grazhdanskogo-mashinostroeniya-sssr-v-gody-pervoy-i-vtoroy-pyatiletok-ekonomiko-geograficheskiy-aspekt
+14-машиностроение:
+  type: article
+  author: Фельдман, Михаил Аркадьевич
+  title: "Развитие гражданского машиностроения СССР в годы первой и второй пятилеток: экономико-географический аспект"
+  parent:
+    title: ЭКО
+    issue: 3
+  date: 2025
+  page-range: 244-267
