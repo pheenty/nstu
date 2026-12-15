@@ -679,3 +679,265 @@
     issue: 3
   date: 2025
   page-range: 244-267
+
+# https://cyberleninka.ru/article/n/vsemirno-istoricheskaya-pobeda-k-75-letiyu-pobedy-sovetskogo-naroda-v-velikoy-otechestvennoy-voyne
+15-военно-политические-итоги:
+  type: article
+  author:
+    - Цветков, Анатолий Исаакович
+    - Кукарека, Андрей Николаевич
+  title: "Всемирно-историческая победа: к 75-летию Победы советского народа в Великой Отечественной войне"
+  parent:
+    title: Обозреватель-Observer
+    issue: 5 (364)
+  date: 2020
+  page-range: 6-16
+
+# https://cyberleninka.ru/article/n/yaltinsko-potsdamskie-soglasheniya-i-novyy-miroporyadok
+15-ялтинско-потсдамские-соглашения:
+  type: article
+  author: Назаров, Владимир Павлович
+  title: Ялтинско-Потсдамские соглашения и новый миропорядок
+  parent:
+    title: Обозреватель-Observer
+    issue: 5 (364)
+  date: 2020
+  page-range: 29-38
+
+# https://cyberleninka.ru/article/n/vosstanovlenie-ekonomiki-sssr-v-poslevoennyy-period-1945-1948
+15-восстановление-экономики:
+  type: article
+  author: Айдинов, Халин Тохтарович
+  title: Восстановление экономики СССР в послевоенный период (1945–1948 гг.)
+  parent:
+    title: Власть
+    volume: 24
+    issue: 10
+  date: 2016
+  page-range: 160-164
+
+# https://demreview.hse.ru/article/view/1752
+15-демографические-последствия:
+  type: article
+  author: Вишневский, Анатолий Григорьевич
+  title: Демографические последствия Великой Отечественной войны
+  parent:
+    type: web
+    title: Демографическое обозрение
+  date: 2016
+  issue: 2
+  page-range: 6-42
+  url:
+    value: https://demreview.hse.ru/article/view/1752
+    date: 2026-12-12
+
+# https://cyberleninka.ru/article/n/diskurs-istoricheskoy-pamyati-o-velikoy-otechestvennoy-voyne-v-dalnevostochnom-obschestve-2020-h-gg
+15-историческая-память:
+  type: article
+  author: Ткачева, Галина Анатольевна
+  title: Дискурс исторической памяти о Великой Отечественной войне в дальневосточном обществе 2020-х гг.
+  parent:
+    title: Труды ИИАЭ ДВО РАН
+    volume: 42
+    issue: 4
+  date: 2023
+  page-range: 218-234
+
+# https://cyberleninka.ru/article/n/kontseptsiya-razvitogo-sotsializma-kak-otvet-sssr-na-ideologicheskie-i-sotsialno-ekonomicheskie-vyzovy-vremeni-1964-1982
+16-развитой-социализм:
+  type: article
+  author: Синицын, Фёдор Леонидович
+  title: "Концепция «развитого социализма» как ответ СССР на идеологические и социально-экономические вызовы времени (1964–1982)"
+  parent:
+    title: Известия СГУ
+    volume: 22
+    issue: 1
+  date: 2022
+  page-range: 29-39
+
+# https://cyberleninka.ru/article/n/kontsept-razvitogo-sotsializma-v-sovetskoy-teorii-gosudarstva-i-ideologii
+16-концепт-развитого-социализма:
+  type: article
+  author: Никандров, Алексей Всеволодович
+  title: Концепт развитого социализма в советской теории государства и идеологии
+  parent:
+    title: Вестник ТГУ
+    issue: 81
+  date: 2024
+  page-range: 253-261
+
+# https://cyberleninka.ru/article/n/evolyutsiya-sotsialnoy-politiki-sovetskogo-gosudarstva-vo-vtoroy-polovine-1950-h-seredine-1980-h-gg
+16-социальная-политика-эволюция:
+  type: article
+  author: Гуменюк, Алексей Анатольевич
+  title: Эволюция социальной политики советского государства во второй половине 1950-х – середине 1980-х гг.
+  parent:
+    title: Известия СГУ
+    volume: 16
+    issue: 2
+  date: 2016
+  page-range: 152-160
+
+# https://cyberleninka.ru/article/n/zhilischnyy-vopros-serediny-1970-h-godov-kak-problema-sotsialnogo-obustroystva-v-sssr
+16-жилищный-вопрос:
+  type: article
+  author: Столетова, Анна Сергеевна
+  title: Жилищный вопрос середины 1970-х годов как проблема социального обустройства в СССР
+  parent:
+    title: Известия СГУ
+    volume: 20
+    issue: 4
+  date: 2020
+  page-range: 475-481
+
+# https://cyberleninka.ru/article/n/materialnoe-polozhenie-sovetskih-grazhdan-v-zerkale-obschestvennogo-mneniya-1960-1980-h-godov-po-dannym-pisem-v-tsentralnye-organy-vlasti-i
+16-материальное-положение:
+  type: article
+  author: Столетова, Анна Сергеевна
+  title: Материальное положение советских граждан в зеркале общественного мнения 1960–1980-х годов (по данным писем в центральные органы власти и СМИ)
+  parent:
+    title: Научный диалог
+    issue: 3
+  date: 2020
+  page-range: 402-422
+
+# https://cyberleninka.ru/article/n/partiyno-sovetskaya-nomenklatura-v-usloviyah-brezhnevskoy-kadrovoy-stabilnosti
+16-кадровая-стабильность:
+  type: article
+  author:
+    - Устинкин, Сергей Васильевич
+    - Шунина, Алевтина Александровна
+    - Гинзбург, Борис Львович
+  title: Партийно-советская номенклатура в условиях брежневской «кадровой стабильности»
+  parent:
+    title: Власть
+    issue: 7
+  date: 2012
+  page-range: 27-32
+
+# https://cyberleninka.ru/article/n/ekonomicheskaya-politika-v-sovetskom-soyuze-v-gody-perestroyki
+17-экономика-перестройки:
+  type: article
+  author: Полынов, Матвей Фёдорович
+  title: Экономическая политика в Советском Союзе в годы перестройки
+  parent:
+    title: Вестник СПбГУ. История
+    volume: 69
+    issue: 2
+  date: 2024
+  page-range: 371-386
+
+# https://cyberleninka.ru/article/n/vzaimootnosheniya-soyuznogo-tsentra-i-rossiyskogo-rukovodstva-na-zavershayuschem-etape-perestroyki-1990-1991-gg
+17-центр-россия:
+  type: article
+  author: Полынов, Матвей Фёдорович
+  title: Взаимоотношения союзного Центра и российского руководства на завершающем этапе перестройки. 1990–1991 гг.
+  parent:
+    title: Труды Исторического факультета СПбГУ
+    issue: 15
+  date: 2013
+  page-range: 164-174
+
+# https://cyberleninka.ru/article/n/voyna-zakonov-rsfsr-sssr-v-1990-1991-gg
+17-война-законов:
+  type: article
+  author: Тарасова, Екатерина Александровна
+  title: «Война законов» РСФСР–СССР в 1990–1991 гг.
+  parent:
+    title: Научный диалог
+    issue: 9 (57)
+  date: 2016
+  page-range: 230-246
+
+# https://cyberleninka.ru/article/n/formirovanie-i-razvitie-instituta-prezidentskoy-vlasti-v-sssr-1990-1991
+17-президентство:
+  type: article
+  author: Богданов, Сергей Викторович
+  title: Формирование и развитие института президентской власти в СССР (1990–1991)
+  parent:
+    title: Вестник МГУ
+    issue: 3
+  date: 2011
+  page-range: 106-125
+
+# https://cyberleninka.ru/article/n/dvizhenie-shahterov-v-sssr-1988-1991-gg-kak-proyavlenie-obschestvennoy-samoorganizatsii-etapy-istoricheskogo-razvitiya
+17-шахтеры:
+  type: article
+  author: Баранов, Андрей Владимирович
+  title: "Забастовочное движение шахтёров в СССР (1988–1991 гг.) как проявление общественной самоорганизации: этапы исторического развития"
+  parent:
+    title: Историческая и социально-образовательная мысль
+    volume: 8
+    issue: 6/1
+  date: 2016
+  page-range: 19-25
+
+# https://journals.rudn.ru/political-science/article/download/18123/15600
+18-мюнхенская-речь:
+  type: article
+  author:
+    - Пархитько, Николай Петрович
+    - Мартыненко, Елена Викторовна
+  title: Геополитические аспекты речи В. В. Путина на 43-й мюнхенской конференции по вопросам безопасности. К 10-й годовщине с момента события
+  parent:
+    title: Вестник РУДН
+    volume: 20
+    issue: 1
+  date: 2018
+  page-range: 7-20
+
+# https://www.rsuh.ru/upload/main/vestnik/eiipmo/Vestnik_ehpi_1(2024).pdf
+18-пятидневная-война:
+  type: article
+  author: Привалова, Т. С.
+  title: Некоторые аспекты научного осмысления Пятидневной войны 2008 г. (на примере российской и грузинской историографии)
+  parent:
+    title: Вестник РГГУ
+    issue: 1
+  date: 2024
+  page-range: 102-116
+
+# https://www.vestnik.mgimo.ru/jour/article/view/417
+18-крымский-референдум:
+  type: article
+  author: Токарев, Алексей Александрович
+  title: "Электоральная история постсоветского Крыма: от УССР до России"
+  parent:
+    title: Вестник МГИМО
+    issue: 5 (44)
+  date: 2015
+  page-range: 32-41
+
+# https://www.acjournal.ru/jour/article/view/110
+18-минские-соглашения:
+  type: article
+  author: Шумилов, Михаил Михайлович
+  title: Роль международного сотрудничества в урегулировании вооруженного конфликта на Украине (2014–2015)
+  parent:
+    title: Управленческое консультирование
+    issue: 6
+  date: 2015
+  page-range: 24-39
+
+# https://journals.rudn.ru/political-science/article/view/21845
+18-сирийский-конфликт:
+  type: article
+  author: Васецова, Е. С.
+  title: Проблема урегулирования сирийского конфликта на новом этапе его развития
+  parent:
+    title: Вестник РУДН
+    volume: 21
+    issue: 2
+  date: 2019
+  page-range: 282-294
+
+# http://www.vestnikieran.instituteofeurope.ru/images/Danilov22021.pdf
+18-россия-ес:
+  type: article
+  author: Данилов, Дмитрий Александрович
+  title: "Россия – ЕС: диалог без диалога"
+  parent:
+    title: Вестник ИЕ РАН
+    issue: 2
+  date: 2021
+  page-range: 7-15
