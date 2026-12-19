@@ -1,7 +1,7 @@
 #let init = {
   set text(size: 12pt)
   set align(center)
-  set par(first-line-indent: 0pt, leading: 0.8em, spacing: 0.5em)
+  set par(first-line-indent: 0pt)
 
   [
     МИНИСТЕРСТВО ОБРАЗОВАНИЯ И НАУКИ РОССИЙСКОЙ ФЕДЕРАЦИИ \
@@ -17,7 +17,7 @@
 
   v(1fr)
 
-  strong[ИТОГОВАЯ РАБОТА \ по учебному модулю \ "КУЛЬТУРА И ЛИЧНОСТЬ"]
+  strong[ЗАЧЕТНАЯ РАБОТА \ по дисциплине: \ "ОСНОВЫ ЛИЧНОСТНОЙ И КОММУНИКАТИВНОЙ КУЛЬТУРЫ"]
 
   v(1fr)
 
@@ -29,32 +29,26 @@
 
   [Проверил:]
   table(
-    columns: (2fr, 1fr, 1.25fr, 1.3fr, 0.85fr, 1fr),
-    rows: (auto, auto, 3em, 3em),
+    columns: (1fr,) * 6,
+    rows: 3em,
     align: center + horizon,
     stroke: 0.5pt,
     table.cell(rowspan: 2)[*Раздел*],
     table.cell(rowspan: 2)[*Текущий рейтинг*],
-    table.cell(rowspan: 2)[*Оценка \ за итоговую \ работу*],
+    table.cell(rowspan: 2)[*Оценка \ за зачетную \ работу*],
     table.cell(rowspan: 2)[*Суммарная оценка*],
     table.cell(colspan: 2)[*Проверил*],
     [*ФИО*],
     [*Подпись*],
+    [*КНДР*],
+    [], [], [], [], [],
     [*Культура и личность*],
-    [],
-    [],
-    [],
-    [],
-    [],
+    [], [], [], [], [],
     [*Итоговая оценка*],
-    [],
-    [],
-    [],
-    [],
-    [],
+    [], [], [], [], [],
   )
 
-  v(1fr)
+  v(2fr)
 
   strong[НОВОСИБИРСК \ 2026]
 
