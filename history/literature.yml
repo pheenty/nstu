@@ -216,49 +216,64 @@
   date: 2017
   page-range: 1358-1360
 
-# https://cyberleninka.ru/article/n/mestnoe-samoupravlenie-v-rossii-samobytnaya-istoriya-formirovaniya-do-nachala-xx-v
-5-местное-самоуправление:
+# https://cyberleninka.ru/article/n/pomestie-votchina-imenie-dacha-zemelnyy-uchastok-v-ponyatiynom-apparate-zakonodatelnyh-aktov-xvi-xviii-vekov-istoriko-pravovoy
+5-понятия-землевладения:
   type: article
-  author: Локшина, Ксения Николаевна
-  title: "Местное самоуправление в России: самобытная история формирования (до начала XX в.)"
+  author: Зазолина, Елена Викторовна
+  title: "«Поместье», «вотчина», «имение», «дача», «земельный участок» в понятийном аппарате законодательных актов XVI–XVIII веков: историко-правовой анализ"
   parent:
-    title: "Локус: люди, общество, культуры, смыслы"
-    issue: 2
-  date: 2014
-  page-range: 76-87
+    title: Сибирское юридическое обозрение
+    volume: 22
+    issue: 3
+  date: 2025
+  page-range: 375-387
 
-# https://cyberleninka.ru/article/n/administrativnye-reformy-v-rossii-serediny-xvi-veka-kak-istoriograficheskaya-problema
-5-реформы:
+# https://cyberleninka.ru/article/n/diskussionnye-voprosy-izucheniya-gosudareva-dvora-v-russkom-gosudarstve-serediny-xvi-v
+5-государев-двор:
   type: article
-  author: Долгих, Аркадий Наумович
-  title: Административные реформы в России середины XVI века как историографическая проблема
+  author: Корзинин, Александр Леонидович
+  title: Дискуссионные вопросы изучения Государева двора в русском государстве середины XVI в.
   parent:
-    title: "История: факты и символы"
-    issue: 2 (35)
-  date: 2023
-  page-range: 103-112
+    title: Труды Исторического факультета СПбГУ
+    issue: 10
+  date: 2012
+  page-range: 127-132
 
-# https://cyberleninka.ru/article/n/samoupravlenie-v-dorevolyutsionnoy-rossii-istoriko-pravovoy-aspekt
-5-самоуправление:
+# https://cyberleninka.ru/article/n/konnost-lyudnost-i-oruzhnost-russkoy-konnitsy-v-epohu-livonskoy-voyny-1558-1583-gg
+5-конность-оружность:
   type: article
-  author: Братцева, Е. А.
-  title: Самоуправление в дореволюционной России (историко-правовой аспект)
+  author: Курбатов, О. А.
+  title: «Конность, людность и оружность» русской конницы в эпоху Ливонской войны 1558–1583 гг.
   parent:
-    title: Вестник Университета имени О. Е. Кутафина
-    issue: 5 (81)
-  date: 2021
-  page-range: 219-224
+    type: web
+    title: "История военного дела: исследования и источники"
+  date: 2013
+  page-range: 236-295
+  url:
+    value: http://www.milhist.info/2013/08/14/kyrbatov_3/
+    date: 2026-12-16
 
-# https://cyberleninka.ru/article/n/krah-reform-ivana-iv-groznogo
-5-крах-реформ:
+# https://cyberleninka.ru/article/n/osobennosti-vybora-institutsionalnogo-puti-razvitiya-v-vostochnoy-evrope-xvi-xvii-vekov-moskovskoe-gosudarstvo-i-rech-pospolitaya
+5-землевладение-московии:
   type: article
-  author: Швец, Юрий Павлович
-  title: Крах реформ Ивана IV Грозного
+  author: Вдовин, М. С.
+  title: "Особенности выбора институционального пути развития в Восточной Европе XVI—XVII веков: Московское государство и Речь Посполитая"
   parent:
-    title: Известия АлтГУ
-    issue: 4 (3)
-  date: 2008
-  page-range: 264-266
+    title: Балтийский регион
+    issue: 4
+  date: 2011
+  page-range: 111-122
+
+# https://cyberleninka.ru/article/n/prigovory-o-tserkovno-monastyrskom-zemlevladenii-v-period-pravleniyaivana-groznogo
+5-церковное-землевладение:
+  type: article
+  author: Шапошник, Вячеслав Валентинович
+  title: Приговоры о церковно-монастырском землевладении в период правления Ивана Грозного
+  parent:
+    title: Христианское чтение
+    issue: 3
+  date: 2012
+  page-range: 6-31
 
 # https://cyberleninka.ru/article/n/smuta-v-moskovskom-gosudarstve-v-nachale-xvii-v-i-ee-vliyanie-na-transformatsiyu-osnov-i-printsipov-rossiyskoy-gosudarstvennosti
 6-смута-в-москве:
