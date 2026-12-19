@@ -875,18 +875,6 @@
   date: 2011
   page-range: 106-125
 
-# https://cyberleninka.ru/article/n/dvizhenie-shahterov-v-sssr-1988-1991-gg-kak-proyavlenie-obschestvennoy-samoorganizatsii-etapy-istoricheskogo-razvitiya
-17-шахтеры:
-  type: article
-  author: Баранов, Андрей Владимирович
-  title: "Забастовочное движение шахтёров в СССР (1988–1991 гг.) как проявление общественной самоорганизации: этапы исторического развития"
-  parent:
-    title: Историческая и социально-образовательная мысль
-    volume: 8
-    issue: 6/1
-  date: 2016
-  page-range: 19-25
-
 # https://journals.rudn.ru/political-science/article/download/18123/15600
 18-мюнхенская-речь:
   type: article
@@ -945,14 +933,3 @@
     issue: 2
   date: 2019
   page-range: 282-294
-
-# http://www.vestnikieran.instituteofeurope.ru/images/Danilov22021.pdf
-18-россия-ес:
-  type: article
-  author: Данилов, Дмитрий Александрович
-  title: "Россия – ЕС: диалог без диалога"
-  parent:
-    title: Вестник ИЕ РАН
-    issue: 2
-  date: 2021
-  page-range: 7-15
