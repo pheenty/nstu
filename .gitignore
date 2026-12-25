@@ -1,4 +1,11 @@
+# typst
 **/*.pdf
 
+# gcc
 **/a.out
-**/build*
+
+# meson
+# is self-ignored
+
+# marimo
+**/__marimo__/session/
