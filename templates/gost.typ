@@ -115,7 +115,7 @@
   city: [Новосибирск #datetime.today().year()],
   authors_fmt: (authors, group) => {
     if authors.len() > 1 [Выполнили студенты] else [Выполнил студент]
-    [группы #group \ ]
+    [ группы #group \ ]
     authors.join[,\ ]
   },
 ) = {
